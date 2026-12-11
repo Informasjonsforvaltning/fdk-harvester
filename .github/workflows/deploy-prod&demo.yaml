@@ -15,7 +15,7 @@ jobs:
     uses: Informasjonsforvaltning/workflows/.github/workflows/build-push.yaml@main
     with:
       app_name: fdk-harvester
-      java_version: '21'
+      java_version: '25'
       coverage_file_path: ./target/site/jacoco/jacoco.xml
       environment: prod
       gh_environment: prod
